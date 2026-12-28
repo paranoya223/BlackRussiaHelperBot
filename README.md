@@ -1,5 +1,5 @@
 # BlackRussiaHelperBot
-BLACK RUSSIA Telegram Bo
+BLACK RUSSIA Telegram Bot
 import os
 import sqlite3
 import socket
